@@ -16,3 +16,4 @@ There are a variety of automated tools to help track what's going on.
 
 It is easier to stay on top of multiple subtle issues by using software that was designed for coders. 
 
+Surely this would be useful for proposed laws, proposed Constitutions, or any documents that must be written carefully with input from multiple people.
